@@ -23,6 +23,14 @@ Note: we run modified BBP requirements so make sure to read the guide - it's not
 
 Also, you can hold F in-game while looking at any buildable structure to be notified of its construction or upgrade requirements.
 
+# Global Chat
+
+We have our own global chat system. 
+
+If you want to speak to other players in-game via chat, you'll need to find a Garmin Foretrex GPS watch. Throw a battery in it and you can press `P` to open the chat GUI.
+
+It also doubles as a wearable GPS device - pretty handy for social adventurers.
+
 # Quests
 
 We run Expansion Quests on our server.
@@ -47,6 +55,10 @@ There are limitations on what is allowed for paying players - there can be no pa
 
 Check out our [Discord](https://discord.hardcoredayz.com/) or [donation page](https://donate.hardcoredayz.com/) for more information.
 
-# Unique Locations
+# Custom Content & Unique Locations
 
 There are many new locations scattered across Livonia - you'll need to explore to find them in-game.
+
+We also run 100+ custom mods to add immersion to the game. Way too many to list. If you want to see a wiki guide for a handful of them, check this guide here - or ask other players in-game:
+
+https://github.com/ZenarchistCode/ZenModPack/wiki/
