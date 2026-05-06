@@ -1,0 +1,202 @@
+# HardcoreDayZ Raid Guide - Breaching Charges
+
+This guide explains which base parts can be raided with breaching charges and roughly how many charges are required.
+
+---
+
+## Breaching Charge Basics
+
+| Charge | Raid Damage | Notes |
+|---|---:|---|
+| Breaching Charge | 1 | Standard charge. |
+| Heavy Breaching Charge | 2 | Counts as two standard charges. |
+
+Both charge types work on every raidable object listed in this guide.
+
+### Timing and Danger Zone
+
+| Setting | Value |
+|---|---:|
+| Time to plant | 30 seconds |
+| Time to explode | 6 minutes |
+| Time to defuse | 10 seconds |
+| Object damage radius | 1 metre |
+| Player damage radius | 5 metres |
+
+Charges do not only destroy locks. They damage and destroy the target object directly. Locks may be destroyed as part of the object destruction process.
+
+---
+
+## Charge Amounts
+
+| Strength | Breaching Charges | Heavy Breaching Charges |
+|---|---:|---:|
+| Light | 1 | 1 |
+| Medium | 2 | 1 |
+| Reinforced | 3 | 2 |
+| Heavy Reinforced | 4 | 2 |
+| Maximum Reinforced | 6 | 3 |
+
+---
+
+# Building Fortifications
+
+## Door Barricade
+
+This applies to the regular single-door barricade.
+
+| Barricade State | Breaching Charges | Heavy Breaching Charges |
+|---|---:|---:|
+| Any wooden barricade stage | 1 | 1 |
+| Partial metal barricade | 2 | 1 |
+| Fully metal barricade | 4 | 2 |
+
+### How it breaks
+
+Each successful raid removes the strongest remaining barricade part first.
+
+For single-door barricades, metal plates are removed before wooden planks.
+
+---
+
+## Double Door Barricade
+
+| Barricade State | Breaching Charges | Heavy Breaching Charges |
+|---|---:|---:|
+| Any wooden barricade stage | 1 | 1 |
+| Partial metal barricade | 2 | 1 |
+| Fully metal barricade | 4 | 2 |
+
+### How it breaks
+
+Each successful raid removes the strongest remaining barricade part first.
+
+For double-door barricades, metal plates are removed before wooden planks.
+
+---
+
+## Window Barricades
+
+Window barricades are supported by the compatibility code, but they are not currently included in the active raidable object list.
+
+That means they are not covered by this raid table unless they are added to the server config.
+
+---
+
+# Vanilla Base Building
+
+## Flag Pole
+
+| Object | Breaching Charges | Heavy Breaching Charges |
+|---|---:|---:|
+| Territory Flag / Flag Pole | 1 | 1 |
+
+---
+
+## Fence Gates
+
+| Gate State | Breaching Charges | Heavy Breaching Charges |
+|---|---:|---:|
+| Wooden Gate | 1 | 1 |
+| Half-Metal Gate | 1 | 1 |
+| Metal Gate | 2 | 1 |
+
+---
+
+# BaseBuildingPlus
+
+## Large and Small Doors
+
+This applies to both Large Door and Small Door.
+
+| Door State | Breaching Charges | Heavy Breaching Charges |
+|---|---:|---:|
+| Frame only | 1 | 1 |
+| Frame with any door attached | 1 | 1 |
+| Wooden wall section only | 1 | 1 |
+| Wooden wall section with wooden door | 1 | 1 |
+| Wooden wall section with metal door | 2 | 1 |
+| Sheet metal wall section only | 2 | 1 |
+| Sheet metal wall section with wooden door | 2 | 1 |
+| Sheet metal wall section with metal door | 4 | 2 |
+| Reinforced / concrete wall section only | 6 | 3 |
+| Reinforced / concrete wall section with wooden door | 3 | 2 |
+| Reinforced / concrete wall section with metal door | 4 | 2 |
+| Reinforced / concrete wall section with reinforced door | 6 | 3 |
+
+---
+
+## Roof Hatch and Floor Hatch
+
+This applies to both Roof Hatch and Floor Hatch, including hatch variants with stairs.
+
+| Hatch State | Breaching Charges | Heavy Breaching Charges |
+|---|---:|---:|
+| Frame only | 1 | 1 |
+| Frame with any hatch door attached | 1 | 1 |
+| Wooden hatch/floor/roof section only | 1 | 1 |
+| Wooden section with wooden hatch | 1 | 1 |
+| Wooden section with metal hatch | 2 | 1 |
+| Sheet metal section only | 2 | 1 |
+| Sheet metal section with wooden hatch | 2 | 1 |
+| Sheet metal section with metal hatch | 4 | 2 |
+| Reinforced section only | 6 | 3 |
+| Reinforced section with wooden hatch | 3 | 2 |
+| Reinforced section with metal hatch | 4 | 2 |
+| Reinforced section with reinforced hatch | 6 | 3 |
+
+---
+
+## Left Gate, Right Gate, Single Garage Door, and Hanger Doors
+
+This applies to:
+
+- Left Gate
+- Right Gate
+- Single Garage Door
+- Left Hanger Door
+- Right Hanger Door
+
+| Gate State | Breaching Charges | Heavy Breaching Charges |
+|---|---:|---:|
+| Frame only | 1 | 1 |
+| Wooden gate | 1 | 1 |
+| Sheet metal gate | 2 | 1 |
+| Reinforced gate | 6 | 3 |
+
+---
+
+## Chain Link Gate
+
+| Gate State | Breaching Charges | Heavy Breaching Charges |
+|---|---:|---:|
+| Chain Link Gate frame | 1 | 1 |
+| One metal door built | 2 | 1 |
+| Both metal doors built | 4 | 2 |
+
+---
+
+## Double Garage Door
+
+| Door State | Breaching Charges | Heavy Breaching Charges |
+|---|---:|---:|
+| Frame only | 1 | 1 |
+| One wooden door | 1 | 1 |
+| Both wooden doors | 1 | 1 |
+| One metal door | 2 | 1 |
+| Both metal doors | 2 | 1 |
+| One metal door + one wooden door | 1 | 1 |
+| One reinforced door | 6 | 3 |
+| Reinforced door + metal door | 2 | 1 |
+| Both reinforced doors | 6 | 3 |
+
+---
+
+## Important Notes
+
+- Charges only damage objects within 1 metre of the explosion.
+- Both normal and heavy charges can raid every listed object.
+- Heavy charges simply count as 2 raid damage instead of 1.
+- Some objects may take multiple charges before a part is destroyed.
+- Player damage reaches out to 5 metres, with the highest danger inside 2 metres.
+- For Building Fortifications barricades, the strongest remaining barricade part is destroyed first.
