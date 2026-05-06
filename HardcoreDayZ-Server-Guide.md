@@ -59,6 +59,8 @@ Check out our [Discord](https://discord.hardcoredayz.com/) or [donation page](ht
 
 Every week or two we change seasons - from Summer, to [Early Winter](https://steamcommunity.com/sharedfiles/filedetails/?id=3346291656) (with snow), to [Full Winter](https://steamcommunity.com/workshop/filedetails/?id=1984446692), to [Late Winter](https://steamcommunity.com/sharedfiles/filedetails/?id=3346291656) (with rain), to [Autumn](https://steamcommunity.com/sharedfiles/filedetails/?id=3043002153), back to Summer (vanilla).
 
+So if you have a base, make sure to stock up on warm and cool clothing to handle the changes. During the colder seasons some animals can change to Winter variants and some wild food might stop spawning, and some actions may be unavailable like gardening. You may also need to dig a hole in frozen lakes to fish in or fetch water.
+
 # Custom Content & Locations
 
 There are many new and unique locations scattered across Livonia - from castles, to military outposts, to caves you can build in - you'll need to explore to find them in-game.
