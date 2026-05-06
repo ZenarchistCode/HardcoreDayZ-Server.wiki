@@ -15,6 +15,14 @@ The following offenses may get your Steam account banned from our server, and de
 - Abusing alt accounts to engage in combat or raiding after dying on one of your other characters.
 - All bases must be realistic - meaning no crazy monstrosities without foundations, and all base rooms must have at least one raidable entrance.
 
+# Bases & Raiding
+
+Check out our guides for [BaseBuildingPlus](https://github.com/ZenarchistCode/HardcoreDayZ-Server/wiki/Base-Building:-BBP), [Building Fortifications](https://github.com/ZenarchistCode/HardcoreDayZ-Server/wiki/Base-Building:-Fortifications), [Vanilla](https://github.com/ZenarchistCode/HardcoreDayZ-Server/wiki/Base-Building:-Vanilla), and [Breaching Charge](https://github.com/ZenarchistCode/HardcoreDayZ-Server/wiki/Base-Raiding:-Breaching-Charge).
+
+Note: we run modified BBP requirements so make sure to read the guide - it's not the same as other servers.
+
+Also, you can hold F in-game while looking at any buildable structure to be notified of its construction or upgrade requirements.
+
 # Quests
 
 We run Expansion Quests on our server.
@@ -23,14 +31,6 @@ Quests are entirely optional, but they can be a huge advantage for players who w
 
 To get started with quests head to Sanctuary - it's just east of Gliniska. You can't miss it.
 
-# Player Factions
-
-We are officially approved for monetization by Bohemia. This means players who donate to our server can be rewarded with their own faction gear, flag and armband.
-
-There are limitations on what is allowed for paying players - there can be no pay-to-win advantage which we wouldn't want to provide in any case.
-
-Check out our [Discord](https://discord.hardcoredayz.com/) or [donation page](https://donate.hardcoredayz.com/) for more information.
-
 # Airdrops, Missions & Treasure
 
 We run Expansion airdrops on our server, but they are infrequent, and the loot is balanced.
@@ -38,6 +38,14 @@ We run Expansion airdrops on our server, but they are infrequent, and the loot i
 We also run radio AI missions. Keep your radio on at all times to be notified of incoming airdrops and AI missions. But beware - they can be challenging, especially for solo players.
 
 And if you find a treasure photo - don't leave it behind. Treasure photo loot can be extremely rewarding, especially for fresher players looking to settle in and build a base.
+
+# Player Factions
+
+We are officially approved for monetization by Bohemia. This means players who donate to our server can be rewarded with their own faction gear, flag and armband.
+
+There are limitations on what is allowed for paying players - there can be no pay-to-win advantage which we wouldn't want to provide in any case.
+
+Check out our [Discord](https://discord.hardcoredayz.com/) or [donation page](https://donate.hardcoredayz.com/) for more information.
 
 # Unique Locations
 
