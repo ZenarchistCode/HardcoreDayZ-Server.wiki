@@ -57,7 +57,7 @@ Check out our [Discord](https://discord.hardcoredayz.com/) or [donation page](ht
 
 # Weather Seasons
 
-Every week or two we change seasons - from Summer, to (Early Winter)[https://steamcommunity.com/sharedfiles/filedetails/?id=3346291656] (with snow), to [Full Winter](https://steamcommunity.com/workshop/filedetails/?id=1984446692), to [Late Winter](https://steamcommunity.com/sharedfiles/filedetails/?id=3346291656) (with rain), to [Autumn](https://steamcommunity.com/sharedfiles/filedetails/?id=3043002153), back to Summer (vanilla).
+Every week or two we change seasons - from Summer, to [Early Winter](https://steamcommunity.com/sharedfiles/filedetails/?id=3346291656) (with snow), to [Full Winter](https://steamcommunity.com/workshop/filedetails/?id=1984446692), to [Late Winter](https://steamcommunity.com/sharedfiles/filedetails/?id=3346291656) (with rain), to [Autumn](https://steamcommunity.com/sharedfiles/filedetails/?id=3043002153), back to Summer (vanilla).
 
 # Custom Content & Locations
 
