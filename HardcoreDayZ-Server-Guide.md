@@ -55,6 +55,10 @@ There are limitations on what is allowed for paying players - there can be no pa
 
 Check out our [Discord](https://discord.hardcoredayz.com/) or [donation page](https://donate.hardcoredayz.com/) for more information.
 
+# Weather Seasons
+
+Every week or two we change seasons - from Summer, to (Early Winter)[https://steamcommunity.com/sharedfiles/filedetails/?id=3346291656] (with snow), to [Full Winter](https://steamcommunity.com/workshop/filedetails/?id=1984446692), to [Late Winter](https://steamcommunity.com/sharedfiles/filedetails/?id=3346291656) (with rain), to [Autumn](https://steamcommunity.com/sharedfiles/filedetails/?id=3043002153), back to Summer (vanilla).
+
 # Custom Content & Unique Locations
 
 There are many new locations scattered across Livonia - you'll need to explore to find them in-game.
