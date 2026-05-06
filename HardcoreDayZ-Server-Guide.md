@@ -1,0 +1,29 @@
+<img width="270" height="150" alt="icon" src="https://github.com/user-attachments/assets/43d05dfd-0991-4a5a-8be9-21c8bc1982dc" />
+
+# Quests
+
+We run Expansion Quests on our server.
+
+Quests are entirely optional, but they can be a huge advantage for players who want to build a base and join the community.
+
+To get started with quests head to Sanctuary - it's just east of Gliniska. You can't miss it.
+
+# Player Factions
+
+We are officially approved for monetization by Bohemia. This means players who donate to our server can be rewarded with their own faction gear, flag and armband.
+
+There are limitations on what is allowed for paying players - there can be no pay-to-win advantage which we wouldn't want to provide in any case.
+
+Check out our [Discord](https://discord.hardcoredayz.com/) or [donation page](https://donate.hardcoredayz.com/) for more information.
+
+# Airdrops, Missions & Treasure
+
+We run Expansion airdrops on our server, but they are infrequent, and the loot is balanced.
+
+We also run radio AI missions. Keep your radio on at all times to be notified of incoming airdrops and AI missions. But beware - they can be challenging, especially for solo players.
+
+And if you find a treasure photo - don't leave it behind. Treasure photo loot can be extremely rewarding, especially for fresher players looking to settle in and build a base.
+
+# Unique Locations
+
+There are many new locations scattered across Livonia - you'll need to explore to find them in-game.
