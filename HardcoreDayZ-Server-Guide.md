@@ -61,7 +61,7 @@ Every week or two we change seasons - from Summer, to (Early Winter)[https://ste
 
 # Custom Content & Locations
 
-There are many new locations scattered across Livonia - you'll need to explore to find them in-game.
+There are many new and unique locations scattered across Livonia - from castles, to military outposts, to caves you can build in - you'll need to explore to find them in-game.
 
 We also run 100+ custom mods to add immersion to the game. Way too many to list. If you want to see a wiki guide for a handful of them, check this guide here - or ask other players in-game:
 
