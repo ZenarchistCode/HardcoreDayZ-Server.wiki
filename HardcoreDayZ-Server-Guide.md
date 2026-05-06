@@ -31,13 +31,19 @@ If you want to speak to other players in-game via chat, you'll need to find a Ga
 
 It also doubles as a wearable GPS device - pretty handy for social adventurers.
 
-# Quests
+# Quests & Traders
 
 We run Expansion Quests on our server.
 
 Quests are entirely optional, but they can be a huge advantage for players who want to build a base and join the community.
 
 To get started with quests head to Sanctuary - it's just east of Gliniska. You can't miss it.
+
+Sanctuary is our community hub. It's where most players regroup, collect and deliver weekly quests, and visit the civilian and vehicle traders.
+
+Sanctuary is a safezone - but it's the only safezone on our server, and be careful venturing around it - the guards can only protect you while you're near the perimeter.
+
+Our traders are balanced. You can't get rare or powerful gear here, just basic supplies and civilian vehicles. The Black Market trader sells better gear - but you'll still need to loot your way to the top on our server, and be careful at the Black Market trader... it is NOT a safezone.
 
 # Airdrops, Missions & Treasure
 
