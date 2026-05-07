@@ -1,22 +1,26 @@
+# Expansion Book
+
+If you press `B` in-game and click Crafting Recipes, most of our important crafting recipes are listed in-game in the book.
+
 # MMG Storage Crafting Guide
 
 Below is a list of MMG's craftable storage items and kits.
 
 ## Quick Recipe List
 
-| Craftable Item | Required Materials | Notes |
-|---|---:|---|
-| Supply Crate - Level 1 | 10 Wooden Planks, 60 Nails | Creates the first supply crate. |
-| Supply Crate - Level 2 Upgrade | 10 Wooden Planks, 30 Nails | Upgrade from Level 1. Crate must be closed and empty. |
-| Supply Crate - Level 3 Upgrade | 12 Wooden Planks, 40 Nails | Upgrade from Level 2. Crate must be closed and empty. |
-| Gun Rack Planks | 10 Wooden Planks, Hand Saw | Hand Saw is required but not consumed. |
-| Craftable Wooden Gun Rack | 10 Gun Rack Planks, 45 Nails | Gun Rack Planks are consumed. |
-| Craftable Tent Kit | 5 Wooden Planks, 1 Camo Net | Camo Net is consumed. |
-| Gear Stand Kit | 10 Wooden Planks, 50 Nails | Recipe is config-toggleable. |
-| Wooden Gun Wall Kit | 10 Wooden Planks, 40 Nails | Recipe is config-toggleable. |
-| Metal Gun Wall Kit | 5 Metal Sheets, 40 Nails | Recipe is config-toggleable. |
-| Old Table | 5 Wooden Planks, 45 Nails | Recipe is config-toggleable. |
-| Wall Shelf | 5 Wooden Planks, 50 Nails | Recipe is config-toggleable. |
+| Craftable Item | Required Materials |
+|---|---:|
+| Supply Crate - Level 1 | 10 Wooden Planks, 60 Nails
+| Supply Crate - Level 2 Upgrade | 10 Wooden Planks, 30 Nails
+| Supply Crate - Level 3 Upgrade | 12 Wooden Planks, 40 Nails
+| Gun Rack Planks | 10 Wooden Planks, Hand Saw
+| Craftable Wooden Gun Rack | 10 Gun Rack Planks, 45 Nails
+| Craftable Tent Kit | 5 Wooden Planks, 1 Camo Net
+| Gear Stand Kit | 10 Wooden Planks, 50 Nails
+| Wooden Gun Wall Kit | 10 Wooden Planks, 40 Nails
+| Metal Gun Wall Kit | 5 Metal Sheets, 40 Nails
+| Old Table | 5 Wooden Planks, 45 Nails
+| Wall Shelf | 5 Wooden Planks, 50 Nails
 
 ---
 
@@ -156,20 +160,6 @@ Craft a wall shelf.
 
 ---
 
-# Server Toggle Notes
-
-Several recipes are controlled by server config toggles. If a recipe does not appear in-game, it may be disabled by server settings.
-
-Config-toggleable recipes include:
-
-- Craftable Wooden Gun Rack
-- Craftable Tent Kit
-- Supply Crate crafting
-- Gear Stand Kit
-- Gun Wall Kits
-- Old Table
-- Wall Shelf
-
 # Boomlay Crafting
 
 This lists the craftable Boomlay kits.
@@ -185,12 +175,19 @@ Crafts a workbench which can be used to create special items like fridges, rain 
 
 ## Craftable Workbench Items
 
+If an item requires a blowtorch it also requires a gas canister.
+
 | Item | Sheet Metal | Wooden Planks | Nails | Electric Repair Kit | Metal Wire | Metal Pipe | Tool
 |---|---|---|---|---|---|---|---:|
 | Floor Lamp | | 1 | 25 | 25% | 1 | 1 | Screwdriver
-| Floor Lamp | | 1 | 25 | 25% | 1 | 1 | Screwdriver
-| Floor Lamp | | 1 | 25 | 25% | 1 | 1 | Screwdriver
-| Floor Lamp | | 1 | 25 | 25% | 1 | 1 | Screwdriver
-| Floor Lamp | | 1 | 25 | 25% | 1 | 1 | Screwdriver
-| Floor Lamp | | 1 | 25 | 25% | 1 | 1 | Screwdriver
-| Floor Lamp | | 1 | 25 | 25% | 1 | 1 | Screwdriver
+| Desk Lamp | 1 | 1 | 25 | 25% | | | Screwdriver
+| Fire Storage | 3 | | 25 | | | | Blowtorch
+| Greenhouse | 2 | 20 | 99| | | 1 | Screwdriver
+| Small Fridge | 10 | | 50 | 25% | 1 | | Blowtorch
+| Repair Bench | 10 | 10 | 99 | | | | Blowtorch
+| Solar Panel | 10 | | 50 | 100% | 1 | | Blowtorch
+| Barrel | 10 | | 99| | | | Blowtorch
+| Tire Rack | 5 | | 50| | | | Blowtorch
+| Car Workbench | 10 | | 99 | | | | Blowtorch
+| Solo Locker | 5 | | 75 | | | | Blowtorch
+| Large Locker | 10 | | 99| | | | Blowtorch
