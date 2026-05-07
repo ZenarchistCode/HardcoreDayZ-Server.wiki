@@ -1,3 +1,7 @@
+<img width="270" height="150" alt="icon" src="https://github.com/user-attachments/assets/43d05dfd-0991-4a5a-8be9-21c8bc1982dc" />
+
+# Terje Wiki Guides
+
 Terje's mods are difficult to learn at first, but once you get the hang of them, they bring a great deal of immersion and novelty to the DayZ survival experience.
 
 Consult these guides for help if you need it:
