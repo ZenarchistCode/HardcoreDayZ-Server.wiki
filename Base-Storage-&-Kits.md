@@ -193,3 +193,70 @@ If an item requires a blowtorch it also requires a gas canister.
 | Car Workbench | 10 | | 99 | | | | Blowtorch
 | Solo Locker | 5 | | 75 | | | | Blowtorch
 | Large Locker | 10 | | 99| | | | Blowtorch
+
+---
+
+# Other Kits
+
+## Raid Alarm
+
+Crafts a Discord raid alarm station.
+
+**Step 1: Raid Alarm Station**
+
+| Material | Quantity |
+|---|---:|
+| Wooden Planks | 10 |
+| Nails | 50 |
+
+**Step 2: Connect Field Transceiver**
+
+| Material | Quantity |
+|---|---:|
+| Raid Alarm Station | 1 |
+| Field Transceiver | 1 |
+
+## Drying Frame
+
+Crafts a drying frame for tanning leather.
+
+**Step 1: Drying Frame Unfinished**
+
+| Material | Quantity |
+|---|---:|
+| Wooden Sticks | 5 |
+| Rope | 1 |
+
+**Step 2: Hooked Rope**
+
+| Material | Quantity |
+|---|---:|
+| Bone Hook | 4 |
+| Rope | 1 |
+
+**Step 3: Drying Frame Finished**
+
+| Material | Quantity |
+|---|---:|
+| Unfinished Drying Frame | 1 |
+| Hooked Rope | 1 |
+
+## Dog House
+
+Crafts a place to store your puppy safely.
+
+| Material | Quantity |
+|---|---:|
+| Wooden Planks | 10 |
+| Nails | 50 |
+
+## Camo Shelter
+
+Crafts a deployable camo shelter kit - great for temporary storage in the woods.
+
+| Material | Quantity |
+|---|---:|
+| Wooden Sticks | 2 |
+| Rope | 1 |
+| Long Wooden Stick | 4 |
+| Camo Net | 1 |
