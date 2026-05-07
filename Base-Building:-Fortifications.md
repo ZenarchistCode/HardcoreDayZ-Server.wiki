@@ -1,3 +1,5 @@
+<img width="270" height="150" alt="icon" src="https://github.com/user-attachments/assets/43d05dfd-0991-4a5a-8be9-21c8bc1982dc" />
+
 # Building Fortifications - Construction Material Guide
 
 This guide lists the materials needed to build each Building Fortifications barricade stage.
