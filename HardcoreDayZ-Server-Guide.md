@@ -15,6 +15,10 @@ The following offenses may get your Steam account banned from our server, and de
 - Abusing alt accounts to engage in combat or raiding after dying on one of your other characters.
 - All bases must be realistic - meaning no crazy monstrosities without foundations, and all base rooms must have at least one raidable entrance.
 
+# Terje Mods
+
+We run all of Terje's popular survival mods. They are difficult to learn at first - check his wiki guides for details specific to his mods. We have turned down the difficulty on his mods quite a bit, but it's still a steep learning curve: [Terje Wiki](https://github.com/ZenarchistCode/HardcoreDayZ-Server/wiki/Terje-Wiki-Guides)
+
 # Bases & Raiding
 
 Check out our guides for [BaseBuildingPlus](https://github.com/ZenarchistCode/HardcoreDayZ-Server/wiki/Base-Building:-BBP), [Building Fortifications](https://github.com/ZenarchistCode/HardcoreDayZ-Server/wiki/Base-Building:-Fortifications), [Vanilla](https://github.com/ZenarchistCode/HardcoreDayZ-Server/wiki/Base-Building:-Vanilla), and [Breaching Charge](https://github.com/ZenarchistCode/HardcoreDayZ-Server/wiki/Base-Raiding:-Breaching-Charge).
