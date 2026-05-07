@@ -57,7 +57,7 @@ And if you find a treasure photo - don't leave it behind. Treasure photo loot ca
 
 # Player Factions
 
-We are officially approved for monetization by Bohemia. This means players who donate to our server can be rewarded with their own faction gear, flag and armband.
+We are officially approved for [monetization](https://www.bohemia.net/monetization/approved/dayz) by Bohemia. This means players who donate to our server can be rewarded with their own faction gear, flag and armband.
 
 There are limitations on what is allowed for paying players - there can be no pay-to-win advantage which we wouldn't want to provide in any case.
 
