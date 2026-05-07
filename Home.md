@@ -5,3 +5,11 @@
 Welcome to the HardcoreDayZ Server wiki!
 
 Click the pages on the right sidebar to read about our server & community.
+
+**Quicklinks**:
+
+* [Changelog](https://github.com/ZenarchistCode/HardcoreDayZ-Server/wiki/.Changelog.)
+
+* [Report bug](https://github.com/ZenarchistCode/HardcoreDayZ-Server/wiki/.Report-Bug.)
+
+* [Server Wiki](https://github.com/ZenarchistCode/HardcoreDayZ-Server/wiki/HardcoreDayZ-Server-Guide)
