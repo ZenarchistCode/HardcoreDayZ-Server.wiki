@@ -51,6 +51,8 @@ We run Expansion airdrops on our server, but they are infrequent, and the loot i
 
 We also run radio AI missions. Keep your radio on at all times to be notified of incoming airdrops and AI missions. But beware - they can be challenging, especially for solo players.
 
+Radios also have a random chance to notify you every half an hour of the nearest town location of the player currently online with the highest PVP kill count - so you can either avoid them, or hunt them.
+
 And if you find a treasure photo - don't leave it behind. Treasure photo loot can be extremely rewarding, especially for fresher players looking to settle in and build a base.
 
 # Player Factions
