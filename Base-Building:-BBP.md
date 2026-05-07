@@ -2,6 +2,10 @@
 
 This guide lists the materials required to build and upgrade Base Building Plus structures on our server.
 
+Our server runs a customized BBP materials list so it will be different to any server you've played on before.
+
+For example - some kits now require logs to build which previously didn't, and all gates/doors/windows require metal wire to construct the frame.
+
 Note: when in doubt, hold F in-game on a structure to list its possible construction options and required materials.
 
 ## Quick Notes
@@ -95,7 +99,7 @@ Note: when in doubt, hold F in-game on a structure to list its possible construc
 
 | Build / Upgrade | Build after | Materials Required |
 |---|---|---|
-| Door Frame | Start here | 10x Nails<br>5x Wooden Planks |
+| Door Frame | Start here | 10x Nails<br>5x Wooden Planks<br>Metal Wire |
 | (T1) Log Wall | Door Frame | 20x Nails<br>4x Wooden Logs |
 | (T1) Wood Door | Door Frame | 15x Nails<br>8x Wooden Planks |
 | (T2) Sheet Metal Door | (T1) Wood Door | 15x Nails<br>5x Sheet Metal |
@@ -110,7 +114,7 @@ Note: when in doubt, hold F in-game on a structure to list its possible construc
 
 | Build / Upgrade | Build after | Materials Required |
 |---|---|---|
-| Window Frame | Start here | 10x Nails<br>5x Wooden Planks |
+| Window Frame | Start here | 10x Nails<br>5x Wooden Planks<br>Metal Wire |
 | (T1) Log Wall | Window Frame | 25x Nails<br>4x Wooden Logs |
 | (T1) Wooden Hatch | Window Frame | 15x Nails<br>2x Wooden Planks |
 | (T2) Metal Hatch | (T1) Wooden Hatch | 15x Nails<br>5x Sheet Metal |
@@ -126,7 +130,7 @@ Note: when in doubt, hold F in-game on a structure to list its possible construc
 
 | Build / Upgrade | Build after | Materials Required |
 |---|---|---|
-| Door Frame | Start here | 10x Nails<br>3x Wooden Planks |
+| Door Frame | Start here | 10x Nails<br>3x Wooden Planks<br>Metal Wire |
 | (T1) Log Wall | Door Frame | 15x Nails<br>2x Wooden Logs |
 | (T1) Wood Door | Door Frame | 15x Nails<br>8x Wooden Planks |
 | (T2) Sheet Metal Door | (T1) Wood Door | 15x Nails<br>5x Sheet Metal |
@@ -140,7 +144,7 @@ Note: when in doubt, hold F in-game on a structure to list its possible construc
 
 | Build / Upgrade | Build after | Materials Required |
 |---|---|---|
-| Window Frame | Start here | 10x Nails<br>3x Wooden Planks |
+| Window Frame | Start here | 10x Nails<br>3x Wooden Planks<br>Metal Wire |
 | (T1) Log Wall | Window Frame | 10x Nails<br>1x Wooden Logs |
 | (T1) Wooden Hatch | Window Frame | 5x Nails<br>2x Wooden Planks |
 | (T2) Metal Hatch | (T1) Wooden Hatch | 5x Nails<br>2x Sheet Metal |
@@ -157,7 +161,7 @@ Note: when in doubt, hold F in-game on a structure to list its possible construc
 
 | Build / Upgrade | Build after | Materials Required |
 |---|---|---|
-| Frame | Start here | 10x Nails<br>2x Wooden Logs |
+| Frame | Start here | 10x Nails<br>2x Wooden Logs<br>Metal Wire |
 | Barbwire | Frame | 10x Nails |
 
 ### Chain Link Fence
@@ -172,7 +176,7 @@ Note: when in doubt, hold F in-game on a structure to list its possible construc
 
 | Build / Upgrade | Build after | Materials Required |
 |---|---|---|
-| Gate Frame | Start here | 10x Nails<br>2x Sheet Metal |
+| Gate Frame | Start here | 10x Nails<br>2x Sheet Metal<br>Metal Wire |
 | (T2) Left Door | Gate Frame | 4x Sheet Metal<br>10x Nails |
 | (T1) Right Door | (T2) Left Door | 4x Sheet Metal<br>10x Nails |
 | (T2) Barbwire | Gate Frame | 10x Nails |
@@ -181,7 +185,7 @@ Note: when in doubt, hold F in-game on a structure to list its possible construc
 
 | Build / Upgrade | Build after | Materials Required |
 |---|---|---|
-| Gate Frame | Start here | 10x Nails<br>4x Wooden Planks |
+| Gate Frame | Start here | 10x Nails<br>4x Wooden Planks<br>Metal Wire |
 | (T1) Right Wood Door | Gate Frame | 15x Nails<br>10x Wooden Planks<br>1x Wooden Logs |
 | (T1) Left Wood Door | (T1) Right Wood Door | 15x Nails<br>10x Wooden Planks<br>1x Wooden Logs |
 | (T2) Left Sheet Metal | (T1) Left Wood Door | 5x Sheet Metal<br>10x Nails |
@@ -193,7 +197,7 @@ Note: when in doubt, hold F in-game on a structure to list its possible construc
 
 | Build / Upgrade | Build after | Materials Required |
 |---|---|---|
-| Gate Frame | Start here | 10x Nails<br>4x Wooden Planks |
+| Gate Frame | Start here | 10x Nails<br>4x Wooden Planks<br>Metal Wire |
 | (T1) Wooden Gate | Gate Frame | 25x Nails<br>20x Wooden Planks<br>1x Wooden Logs |
 | (T3) Reinforced Gate | Gate Frame | 1x Mortar Mix<br>3x Concrete Brick Pile |
 | (T2) Sheet Metal | (T1) Wooden Gate | 8x Sheet Metal<br>20x Nails |
@@ -202,7 +206,7 @@ Note: when in doubt, hold F in-game on a structure to list its possible construc
 
 | Build / Upgrade | Build after | Materials Required |
 |---|---|---|
-| Gate Frame | Start here | 10x Nails<br>4x Wooden Planks |
+| Gate Frame | Start here | 10x Nails<br>4x Wooden Planks<br>Metal Wire |
 | (T1) Wooden Gate | Gate Frame | 25x Nails<br>20x Wooden Planks<br>1x Wooden Logs |
 | (T3) Reinforced Gate | Gate Frame | 1x Mortar Mix<br>3x Concrete Brick Pile |
 | (T2) Sheet Metal | (T1) Wooden Gate | 10x Sheet Metal<br>20x Nails |
@@ -211,7 +215,7 @@ Note: when in doubt, hold F in-game on a structure to list its possible construc
 
 | Build / Upgrade | Build after | Materials Required |
 |---|---|---|
-| Gate Frame | Start here | 10x Nails<br>4x Wooden Planks |
+| Gate Frame | Start here | 10x Nails<br>4x Wooden Planks<br>Metal Wire |
 | (T1) Wooden Gate | Gate Frame | 25x Nails<br>20x Wooden Planks<br>2x Wooden Logs |
 | (T3) Reinforced Gate | Gate Frame | 1x Mortar Mix<br>3x Concrete Brick Pile |
 | (T2) Sheet Metal | (T1) Wooden Gate | 10x Sheet Metal<br>20x Nails |
@@ -307,7 +311,7 @@ Note: when in doubt, hold F in-game on a structure to list its possible construc
 
 | Build / Upgrade | Build after | Materials Required |
 |---|---|---|
-| Hanger Roof Frame | Start here | 10x Nails<br>4x Wooden Planks |
+| Hanger Roof Frame | Start here | 10x Nails<br>4x Wooden Planks<br>Metal Wire |
 | (T1) Hanger Roof Wooden | Hanger Roof Frame | 24x Nails<br>16x Wooden Planks<br>1x Wooden Logs |
 | (T3) Hanger Roof Reinforced | Hanger Roof Frame | 1x Mortar Mix<br>3x Concrete Brick Pile |
 | (T2) Hanger Roof Metal | (T1) Hanger Roof Wooden | 5x Sheet Metal<br>10x Nails |
@@ -316,7 +320,7 @@ Note: when in doubt, hold F in-game on a structure to list its possible construc
 
 | Build / Upgrade | Build after | Materials Required |
 |---|---|---|
-| Hanger Roof Frame | Start here | 10x Nails<br>4x Wooden Planks |
+| Hanger Roof Frame | Start here | 10x Nails<br>4x Wooden Planks<br>Metal Wire |
 | (T1) Hanger Roof Wooden | Hanger Roof Frame | 24x Nails<br>16x Wooden Planks<br>1x Wooden Logs |
 | (T3) Hanger Roof Reinforced | Hanger Roof Frame | 1x Mortar Mix<br>3x Concrete Brick Pile |
 | (T2) Hanger Roof Metal | (T1) Hanger Roof Wooden | 5x Sheet Metal<br>10x Nails |
@@ -325,7 +329,7 @@ Note: when in doubt, hold F in-game on a structure to list its possible construc
 
 | Build / Upgrade | Build after | Materials Required |
 |---|---|---|
-| Hatch Frame | Start here | 10x Nails<br>5x Wooden Planks |
+| Hatch Frame | Start here | 10x Nails<br>5x Wooden Planks<br>Metal Wire |
 | (T1) Wooden Roof | Hatch Frame | 20x Nails<br>15x Wooden Planks<br>2x Wooden Logs |
 | (T1) Wooden Hatch | Hatch Frame | 10x Nails<br>10x Wooden Planks |
 | (T2) Metal Hatch | (T1) Wooden Hatch | 15x Nails<br>5x Sheet Metal |
@@ -396,6 +400,8 @@ Note: when in doubt, hold F in-game on a structure to list its possible construc
 
 ### Step Ladder
 
+_This builds a deployable step ladder kit for help reaching high places when building. It can only be deployed inside a territory you belong to._
+
 | Build / Upgrade | Build after | Materials Required |
 |---|---|---|
-| Stair | Hologram | 100x Nails<br>100x Wooden Planks |
+| Kit | Deployable | 20x Nails<br>10x Wooden Planks |
