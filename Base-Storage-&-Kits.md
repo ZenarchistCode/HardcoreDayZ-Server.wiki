@@ -10,19 +10,17 @@ Below is a list of MMG's craftable storage items and kits.
 
 ## Quick Recipe List
 
-| Craftable Item | Required Materials |
-|---|---:|
-| Supply Crate - Level 1 | 10 Wooden Planks, 60 Nails
-| Supply Crate - Level 2 Upgrade | 10 Wooden Planks, 30 Nails
-| Supply Crate - Level 3 Upgrade | 12 Wooden Planks, 40 Nails
-| Gun Rack Planks | 10 Wooden Planks, Hand Saw
-| Craftable Wooden Gun Rack | 10 Gun Rack Planks, 45 Nails
-| Craftable Tent Kit | 5 Wooden Planks, 1 Camo Net
-| Gear Stand Kit | 10 Wooden Planks, 50 Nails
-| Wooden Gun Wall Kit | 10 Wooden Planks, 40 Nails
-| Metal Gun Wall Kit | 5 Metal Sheets, 40 Nails
-| Old Table | 5 Wooden Planks, 45 Nails
-| Wall Shelf | 5 Wooden Planks, 50 Nails
+| Craftable Item | Required Materials | Storage |
+|---|---|---:|
+| Supply Crate - Level 1 | 10 Wooden Planks, 60 Nails | 5 Logs, 40 Planks, 5 Firewood, 2 Nails, 100 Slots
+| Supply Crate - Level 2 Upgrade | 10 Wooden Planks, 30 Nails | 10 Logs, 40 Planks, 5 Firewood, 3 Nails, 200 Slots
+| Supply Crate - Level 3 Upgrade | 12 Wooden Planks, 40 Nails | 20 Logs, 80 Planks, 20 Firewood, 4 Nails, 300 Slots
+| Small Wooden Gun Rack | 10 Gun Rack Planks, 45 Nails | 6 Rifles, 30 Slots
+| Gear Stand Kit | 10 Wooden Planks, 50 Nails | 1 Full Player Loadout
+| Wooden Gun Wall Kit | 10 Wooden Planks, 40 Nails | 6 Rifles, 3 Pistols, 1 Ammobox, 40 Slots
+| Metal Gun Wall Kit | 5 Metal Sheets, 40 Nails | 6 Rifles, 3 Pistols, 1 Ammobox, 40 Slots
+| Old Table | 5 Wooden Planks, 45 Nails | 2 Rifles, 4 Tools, 2 Ammoboxes, 50 Slots
+| Wall Shelf | 5 Wooden Planks, 50 Nails | 2 Rifles, 4 Grenades, 1 Pistol, 1 Knife, 70 Slots
 
 ---
 
