@@ -1,3 +1,5 @@
+<img width="270" height="150" alt="icon" src="https://github.com/user-attachments/assets/43d05dfd-0991-4a5a-8be9-21c8bc1982dc" />
+
 # Expansion Book
 
 If you press `B` in-game and click Crafting Recipes, most of our important crafting recipes are listed in-game in the book.
