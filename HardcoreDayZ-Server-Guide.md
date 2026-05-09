@@ -15,6 +15,14 @@ The following offenses may get your Steam account banned from our server, and de
 - Abusing alt accounts to engage in combat or raiding after dying on one of your other characters.
 - All bases must be realistic - meaning no crazy monstrosities without foundations, and all base rooms must have at least one raidable entrance.
 
+# Prepare
+
+You are going to struggle here.
+
+This is not an easy server to survive on - and that is intentional.
+
+While I do my best to balance the server to still be fun, the PVE challenge is intentionally difficult, so if you're not willing to take it slow and learn the ropes then this might not be the right server for you. We have a great community of supportive players - so reach out to members in our [Discord](https://discord.hardcoredayz.com/) who have marked themselves as `Sherpa` or drop by Sanctuary to see if someone will assist you in your goals and learning experience.
+
 # Terje Mods
 
 We run all of Terje's popular survival mods. They are difficult to learn at first - check his wiki guides for details specific to his mods. We have turned down the difficulty on his mods quite a bit, but it's still a steep learning curve: [Terje Wiki](https://github.com/ZenarchistCode/HardcoreDayZ-Server/wiki/Terje-Wiki-Guides)
