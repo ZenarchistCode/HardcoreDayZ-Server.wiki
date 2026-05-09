@@ -22,3 +22,5 @@ Game Port: 2402
 * [Report bug](https://github.com/ZenarchistCode/HardcoreDayZ-Server/wiki/.Report-Bug.)
 
 * [Server Wiki](https://github.com/ZenarchistCode/HardcoreDayZ-Server/wiki/HardcoreDayZ-Server-Guide)
+
+* [Join Discord](https://discord.hardcoredayz.com/)
