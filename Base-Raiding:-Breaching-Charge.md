@@ -20,7 +20,7 @@ Only homemade breaching charges are craftable on our server - heavies can only b
 |---|---:|
 | Gunpowder | Charcoalpowder + Sulfurpowder |
 | Explosive | 5x Gunpowder + Burlap Sack |
-| Breachingcharge | Explosive + Radio |
+| Breachingcharge | Explosive + Personal radio |
 
 ---
 
