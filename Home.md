@@ -6,14 +6,16 @@ Welcome to the HardcoreDayZ Server wiki!
 
 Click the pages on the right sidebar to read about our server & community.
 
-## Connection Info:
+**Connection Info:**
+---
 
 ```
 Server IP: 103.193.80.6
 Game Port: 2402
 ```
 
-## Quicklinks:
+**Quicklinks:**
+---
 
 * [Changelog](https://github.com/ZenarchistCode/HardcoreDayZ-Server/wiki/.Changelog.)
 
