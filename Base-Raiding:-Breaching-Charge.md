@@ -4,6 +4,12 @@
 
 This guide explains which base parts can be raided with breaching charges and roughly how many charges are required.
 
+Gunpowder can spawn inside dynamic gas artillery strike zones, so they're worth suiting up to loot if you have NBC gear on hand.
+
+Sulfur and Charcoal can spawn anywhere - so loot the map far and wide to find the materials you need.
+
+Heavy breaching charges can spawn in the static toxic zones (Radunin or Lukow Airfield), and homemade breaching charges can spawn in the underground bunker.
+
 ---
 
 ## Breaching Charge Basics
