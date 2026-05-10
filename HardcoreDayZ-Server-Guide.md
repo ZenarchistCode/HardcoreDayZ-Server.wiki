@@ -35,6 +35,8 @@ Note: we run modified BBP requirements so make sure to read the guide - it's not
 
 Also, you can hold F in-game while looking at any buildable structure to be notified of its construction or upgrade requirements.
 
+We use Expansion Territories for territory management - build a flag pole fully to claim a 300m radius as your own. And if you raid someone, you'll need to plant a breaching charge on their flag to destroy it if you want to dismantle anything.
+
 # Global Chat
 
 We have our own global chat system. 
