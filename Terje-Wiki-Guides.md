@@ -11,3 +11,8 @@ Consult these guides for help if you need it:
 [Terje Medicine Wiki](https://github.com/TerjeBruoygard/TerjeMods/blob/master/WIKI/en/Medicine/README.md)
 
 [Terje Skills Wiki](https://github.com/TerjeBruoygard/TerjeMods/blob/master/WIKI/en/Skills/README.md)
+
+# Changes
+
+We've made a bunch of tweaks and changes to Terje's mods and config - too many to list here but the important ones to note are:
+* Radiation does not currently spread to items, only players, do disregard the decontamination of radioactive items info in Terje's wiki
