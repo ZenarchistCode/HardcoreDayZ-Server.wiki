@@ -21,7 +21,9 @@ You are going to struggle here.
 
 This is not an easy server to survive on - and that is intentional.
 
-While I do my best to balance the server to still be fun, the PVE challenge is intentionally difficult, so if you're not willing to take it slow and learn the ropes then this might not be the right server for you. We have a great community of supportive players - so reach out to members in our [Discord](https://discord.hardcoredayz.com/) who have marked themselves as `Sherpa` or drop by Sanctuary to see if someone will assist you in your goals and learning experience.
+While I do my best to balance the server to still be fun, the PVE challenge is intentionally difficult, so if you're not willing to take it slow and learn the ropes or you're expecting a face-paced quick-loot experience then this might not be the right server for you. 
+
+We have a great community of supportive players - so reach out to members in our [Discord](https://discord.hardcoredayz.com/) who have marked themselves as `Sherpa` or drop by Sanctuary to see if someone will assist you in your goals and learning experience.
 
 # Terje Mods
 
