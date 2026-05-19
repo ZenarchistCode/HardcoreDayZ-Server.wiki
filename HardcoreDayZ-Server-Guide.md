@@ -83,6 +83,8 @@ Every week or two we change seasons - from Summer, to [Early Winter](https://ste
 
 So if you have a base, make sure to stock up on warm and cool clothing to handle the changes. During the colder seasons some animals can change to Winter variants and some wild fruit and mushrooms can stop spawning, and some actions may take longer (like digging worms) or be unavailable (like digging garden plots). You can grow plants in greenhouses in all seasons, and you can dig a hole with an iceaxe or pickaxe on frozen lakes to fish in or drink from.
 
+NOTE: when fishing from an ice hole you need to stand about one meter away to get the prompt to appear, and it can take a few tries to get the angle right.
+
 # Custom Content & Locations
 
 There are many new and unique locations scattered across Livonia - from castles, to military outposts, to caves you can build in - you'll need to explore to find them in-game.
