@@ -43,9 +43,11 @@ We use Expansion Territories for territory management - build a flag pole fully 
 
 We have our own global chat system. 
 
-If you want to speak to other players in-game via chat, you'll need to find a Garmin Foretrex GPS watch. Throw a battery in it and you can press `P` to open the chat GUI.
+If you want to speak to other players in-game via chat, you'll need to find a Garmin Foretrex GPS watch. They're reasonably easy to find, generally at military locations or anywhere a radio spawns.
 
-It also doubles as a wearable GPS device - pretty handy for social adventurers.
+Throw a battery in it and you can press `P` to open the chat GUI.
+
+It also doubles as a wearable GPS device, and if you hold N it will open the GPS HUD - great for navigation while driving.
 
 # Quests & Traders
 
