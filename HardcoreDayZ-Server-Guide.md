@@ -11,7 +11,7 @@ The following offenses may get your Steam account banned from our server, and de
 **DO NOT DO ANY OF THESE AND YOU'LL FIT IN HERE JUST FINE:**
 
 - Cheating, loot cycling, duping and glitching of any kind. Glitching includes bug abuse and exploiting game mechanics to unfairly raid people or gain an unfair advantage. We run custom cheat detection mods which are server-side and hidden from clients, so don't even try it - you'll get caught.
-- Toxicity - excessive swearing, sexism, racism, or any other kind of unacceptable tism's. Respect your fellow gamer.
+- Toxicity - excessive swearing, sexism, racism, or any other kind of unacceptable tism's. This includes griefing/bullying/etc. Respect your fellow gamer. We're all here to have fun.
 - Abusing alt accounts to engage in combat or raiding after dying on one of your other characters.
 - All bases must be realistic - meaning no crazy monstrosities without foundations, and all base rooms must have at least one raidable entrance.
 
