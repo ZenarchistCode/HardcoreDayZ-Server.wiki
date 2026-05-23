@@ -89,6 +89,14 @@ So if you have a base, make sure to stock up on warm and cool clothing to handle
 
 NOTE: when fishing from an ice hole you need to stand about one meter away to get the prompt to appear, and it can take a few tries to get the angle right.
 
+# Fishing Contest
+
+Each week there is a fishing contest at Sanctuary. Whoever submits the biggest Carp trophy by the end of the week wins a pretty nice prize - check it out if you're bored and want something to do.
+
+To craft a Carp Trophy use a Carp on a Wooden Plank. The "size" of the trophy is randomly calculated, so you might need to craft a few before you get one big enough to be worth submitting!
+
+You cannot see other player's submissions until after the competition ends - so just submit the best one you've got, and hope for the best.
+
 # Custom Content & Locations
 
 There are many new and unique locations scattered across Livonia - from castles, to military outposts, to caves you can build in - you'll need to explore to find them in-game.
