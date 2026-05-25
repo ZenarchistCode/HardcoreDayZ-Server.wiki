@@ -16,7 +16,5 @@ Consult these guides for help if you need it:
 
 We've made a bunch of tweaks and changes to Terje's mods and config - too many to list here but the important ones to note are:
 * Radiation does not currently spread to items, only players, so disregard the decontamination of radioactive items info in Terje's wiki
-* The pain visual effect ebbs and flows - if you get shot your screen isn't an instant kaleidoscope, it will come in waves
 * Mental health does not recover on its own, and having low mental health makes most actions take a longer duration to complete
 * Chatting to players in-game can increase your mental health stat, as can smoking cigarettes, drinking booze, and taking antidepressants
-* Medical comas are disabled - if you die, you die
