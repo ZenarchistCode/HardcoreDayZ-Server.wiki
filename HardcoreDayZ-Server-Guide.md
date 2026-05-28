@@ -16,7 +16,7 @@ The following offenses may get your Steam account banned from our server, and de
 - All bases must be realistic - meaning no crazy monstrosities without foundations, and all base rooms must have at least one raidable entrance.
 - We do not compensate lost gear for anything uncaused by hackers or exploits - this is a game full of bugs, we all die in some way or another at some point - we all have to deal with loss.
 
-DayZ is an unpredictable game. We all die, for all kinds of reasons, many, many times, so no compensation is given for any reason unless there is evidence it was due to unfair play (hacks, exploits, etc). If you require an admin to get you out of trouble every time you get a car stuck, lose a backpack or get raided then this server might not be for you. This server is intended for adventurous players who aren't afraid to start fresh - repeatedly
+DayZ is an unpredictable game. We all die, for all kinds of reasons, many, many times, so no compensation is given for any reason unless there is evidence it was due to unfair play (hacks, exploits, etc). If you require an admin to get you out of trouble every time you get a car stuck, lose a backpack or get raided then this server might not be for you. This server is intended for adventurous players who aren't afraid to start fresh - repeatedly.
 
 # Prepare
 
