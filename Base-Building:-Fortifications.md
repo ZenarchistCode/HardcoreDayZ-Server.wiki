@@ -4,6 +4,8 @@
 
 This guide lists the materials needed to build each Building Fortifications barricade stage.
 
+Note: all base items last 2 weeks in-game without a Territory Flag, with a Territory Flag they stay persistent so long as the flag is raised.
+
 ## Quick Notes
 
 - Some upgrades are optional or mutually exclusive. For example, some barricades let you choose between boarding gaps or adding metal plates.
