@@ -4,6 +4,8 @@
 
 If you press `B` in-game and click Crafting Recipes, most of our important crafting recipes are listed in-game in the book.
 
+Note: all storage items last 2 weeks in-game without a Territory Flag, with a Territory Flag they stay persistent so long as the flag is raised.
+
 # MMG Storage Crafting Guide
 
 Below is a list of MMG's craftable storage items and kits.
