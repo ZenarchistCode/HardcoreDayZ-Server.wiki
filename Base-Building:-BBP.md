@@ -10,6 +10,8 @@ For example - some kits now require logs to build which previously didn't, and a
 
 Note: when in doubt, hold F in-game on a structure to list its possible construction options and required materials.
 
+Note: all base items last 2 weeks in-game without a Territory Flag, with a Territory Flag they stay persistent so long as the flag is raised.
+
 ## Quick Notes
 
 - **Build after** means the part that must already be built before that upgrade becomes available.
