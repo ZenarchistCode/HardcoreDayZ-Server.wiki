@@ -14,6 +14,8 @@ This covers the main vanilla construction objects players can build:
 
 Material counts below are for vanilla DayZ. Modded servers may change these recipes.
 
+Note: all base items last 2 weeks in-game without a Territory Flag, with a Territory Flag they stay persistent so long as the flag is raised.
+
 ---
 
 ## Quick Material Summary
