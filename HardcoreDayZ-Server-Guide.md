@@ -100,6 +100,24 @@ To craft a Carp Trophy use a Carp on a Wooden Plank. The "size" of the trophy is
 
 You cannot see other player's submissions until after the competition ends - so just submit the best one you've got, and hope for the best.
 
+# Car Keys
+
+We run Expansion Car Keys on this server. You can purchase them at the Sanctuary trader.
+
+To use keys with vehicles you need to "pair" a Master Key to a car. To do this, put the key in your hand and press F on an un-paired car to Pair the key to that car. This is now your Master Key and the car cannot be directly bound to any other key.
+
+Once you've bound the Master Key, you can use the Master Key on another non-paired car key to create spare keys for your car - the Master Key has 2 uses before it will not allow binding more keys (so each car can have a maximum of 1 Master Key and 2 spare keys).
+
+A car must have ALL its doors closed (including the trunk and bonnet) to be lockable.
+
+A locked car can be pick-locked using a Lockpick - Lockpicks have a 10% chance to pick the lock, each attempt takes 2 minutes per attempt, and will damage the Lockpick 25% of its max health each try (so a pristine Lockpick will have 4 attempts).
+
+If you lose your keys or want to steal a car you will need to pick the lock of the vehicle to gain access to it. 
+
+When a car is successfully pick-locked, it will de-bind all existing paired car keys rendering them useless, and you will need to bind a new Master Key to it in order to lock it again.
+
+If you lose or sell a car but still have a bound key for it, you can use an Electronic Repair Kit on the key to unbind it from any previous vehicles to reuse it on a new car.
+
 # Custom Content & Locations
 
 There are many new and unique locations scattered across Livonia - from castles, to military outposts, to caves you can build in - you'll need to explore to find them in-game.
