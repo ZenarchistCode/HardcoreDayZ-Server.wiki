@@ -42,6 +42,10 @@ Also, you can hold F in-game while looking at any buildable structure to be noti
 
 We use Expansion Territories for territory management - build a flag pole fully to claim a 300m radius as your own. And if you raid someone, you'll need to plant a breaching charge on their flag to destroy it if you want to dismantle anything.
 
+You can build a Raid Alarm in your base by crafting a raid alarm kit, attaching a Field Transceiver (aka Base Radio) to it, assemble the alarm with your hands, and then attach a car battery and turn it on and input your Discord Webhooks to be notified when a raid is occurring on your base. 
+
+Note: you do NOT need to attach a raid alarm radar dish to use this feature - you just need the raid alarm station assembled and connected.
+
 # Global Chat
 
 We have our own global chat system. 
