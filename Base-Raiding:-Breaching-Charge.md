@@ -12,6 +12,8 @@ Heavy breaching charges can spawn in the static toxic zones (Radunin or Lukow Ai
 
 Only homemade breaching charges are craftable on our server - heavies can only be found in toxic zones.
 
+You cannot raid walls on our server - only doors/objects which allow a codelock to be attached.
+
 ---
 
 ## Crafting
