@@ -73,12 +73,6 @@ This applies to the regular single-door barricade.
 | Partial metal barricade | 2 | 1 |
 | Fully metal barricade | 4 | 2 |
 
-### How it breaks
-
-Each successful raid removes the strongest remaining barricade part first.
-
-For single-door barricades, metal plates are removed before wooden planks.
-
 ---
 
 ## Double Door Barricade
@@ -88,12 +82,6 @@ For single-door barricades, metal plates are removed before wooden planks.
 | Any wooden barricade stage | 1 | 1 |
 | Partial metal barricade | 2 | 1 |
 | Fully metal barricade | 4 | 2 |
-
-### How it breaks
-
-Each successful raid removes the strongest remaining barricade part first.
-
-For double-door barricades, metal plates are removed before wooden planks.
 
 ---
 
