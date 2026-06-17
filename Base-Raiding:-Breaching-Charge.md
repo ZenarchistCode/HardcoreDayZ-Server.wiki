@@ -14,7 +14,7 @@ Only homemade breaching charges are craftable on our server - heavies can only b
 
 You cannot raid walls on our server - only doors/objects which allow a codelock to be attached.
 
-**Note:** raid health resets on server restarts. So make sure to fully destroy a door before the server restarts to avoid wasting charges.
+**Note:** raid health resets on server restarts. So make sure to fully destroy a door before the server restarts to avoid wasting charges. Be careful raiding near scheduled server restarts. Planted charges will deactivate over a server restart and can be re-activated, but the door health will be reset.
 
 ---
 
