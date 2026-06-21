@@ -44,7 +44,7 @@ Both charge types work on every raidable object listed in this guide.
 | Setting | Value |
 |---|---:|
 | Time to plant | 30 seconds |
-| Time to explode | 3 minutes |
+| Time to explode | 2 minutes |
 | Time to defuse | 5 seconds |
 | Object damage radius | 1 metre |
 | Player damage radius | 5 metres |
