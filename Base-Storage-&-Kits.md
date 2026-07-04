@@ -10,9 +10,7 @@ Note: all storage items typically last 2 weeks in-game without a Territory Flag,
 
 All territories have a limit of how many basebuilding objects and stored item cargo is allowed. This is to help maintain server stability.
 
-I know it's annoying, but if we have dozens of bases on the server all hoarding loot, that means we have to wipe the server more frequently to maintain server stability and everyone loses everything much sooner than they would without the limits.
-
-Please refrain from hoarding - if you have collected a lot of the same item, ditch the extra ones you don't need (or sell them at the traders / player-to-player market if they're valuable). Your sacrifice improves server performance for all of us.
+Please refrain from hoarding - if you have collected a lot of the same item, ditch the extra ones you don't need (or sell them at the traders / player-to-player market if they're valuable). Your sacrifice improves server performance for all of us and prolongs wipe cycles.
 
 # MMG Storage Crafting Guide
 
