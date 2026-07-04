@@ -4,7 +4,15 @@
 
 If you press `B` in-game and click Crafting Recipes, most of our important crafting recipes are listed in-game in the book.
 
-Note: all storage items last 2 weeks in-game without a Territory Flag, with a Territory Flag they stay persistent so long as the flag is raised.
+Note: all storage items typically last 2 weeks in-game without a Territory Flag, with a Territory Flag they stay persistent so long as the flag is raised. Flags fall at a faster rate then vanilla and last about 2 weeks from fully raised. So a fully raised flag will keep your base in-game for ~4 weeks unless you login and raise the flag to reset it indefinitely
+
+# Base Storage Limits
+
+All territories have a limit of how many basebuilding objects and stored item cargo is allowed. This is to help maintain server stability.
+
+I know it's annoying, but if we have dozens of bases on the server all hoarding loot, that means we have to wipe the server more frequently to maintain server stability and everyone loses everything much sooner than they would without the limits.
+
+Please refrain from hoarding - if you have collected a lot of the same item, ditch the extra ones you don't need (or sell them at the traders / player-to-player market if they're valuable). Your sacrifice improves server performance for all of us.
 
 # MMG Storage Crafting Guide
 
