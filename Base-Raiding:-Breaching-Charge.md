@@ -208,6 +208,12 @@ This applies to:
 
 ---
 
+## Cabin
+
+| Door State | Breaching Charges | Heavy Breaching Charges |
+|---|---:|---:|
+| Cabin Door | 10 | 5 |
+
 ## Important Notes
 
 - Charges only damage objects within 1 metre of the explosion.
