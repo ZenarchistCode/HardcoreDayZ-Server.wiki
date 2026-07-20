@@ -32,6 +32,18 @@ The cabin is built in stages:
 | Front Window Shutter | 10 Sheet Metal, 100 Nails |
 | Back Window Shutter | 10 Sheet Metal, 100 Nails |
 
+## Fully Constructed Cabin
+
+This includes every available construction part:
+
+| Material | Quantity |
+|---|---:|
+| Large Stones | 64 |
+| Wooden Logs | 120 |
+| Planks | 100 |
+| Nails | 900 |
+| Sheet Metal | 20 |
+
 ---
 
 # Cabin
@@ -256,32 +268,6 @@ The Back Window Shutter requires the completed Rear Wall.
 |---|---:|
 | Sheet Metal | 20 |
 | Nails | 200 |
-
----
-
-# Reference Totals
-
----
-
-## Fully Constructed Cabin
-
-This includes every available construction part:
-
-- Foundations
-- Floor
-- Four Walls
-- Door
-- Roof
-- Front Window Shutter
-- Back Window Shutter
-
-| Material | Quantity |
-|---|---:|
-| Large Stones | 64 |
-| Wooden Logs | 120 |
-| Planks | 100 |
-| Nails | 900 |
-| Sheet Metal | 20 |
 
 ---
 
