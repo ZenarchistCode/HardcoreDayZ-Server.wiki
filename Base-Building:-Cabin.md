@@ -46,10 +46,6 @@ This includes every available construction part:
 
 ---
 
-# Cabin
-
-The Cabin is constructed from a deployed Cabin Construction Toolkit.
-
 ## Required Kit
 
 Craft a Cabin Kit by using 10 planks on 1 large stone.
