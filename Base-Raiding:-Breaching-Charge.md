@@ -24,6 +24,10 @@ WARNING: if you logout or disconnect with a breaching charge anywhere in your pl
 
 This is to prevent players logging out with all their explosives to protect them from raiders. If a breaching charge is dropped onto the ground by this mechanic then its despawn timer is set to 24 hours - so you can stash it in a bush etc if you're far from base and need to logout. Just don't forget to pick it up the next day!
 
+# Safes
+
+You can find some secure safes in contamination zones and the industrial radiation zone - these safes are locked and cannot be opened without the code. The only way to raid a safe is using a Propane Torch - these propane torches can spawn on helicrashes and convoys but are quite rare.
+
 ---
 
 ## Crafting
