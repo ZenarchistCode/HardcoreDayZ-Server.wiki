@@ -8,11 +8,13 @@ Note: all storage items typically last 2 weeks in-game without a Territory Flag,
 
 # Base Storage Limits
 
-All territories have a limit of how many basebuilding objects and stored item cargo is allowed. The limits are automatically enforced. This is to help maintain server stability.
+All territories have a limit of how many basebuilding objects and stored item cargo is allowed, and how many code locks can be attached to doors. The limits are automatically enforced. This is to help maintain server stability and raid balance.
 
-You can increase how many items and basebuilding objects you are permitted to store/build by upgrading your Territory Flag tier. Attach 16 stones and 250 nails then use a Sledgehammer to upgrade the flag.
+You can increase how many items and basebuilding objects you are permitted to store/build by upgrading your Territory Flag tier. Attach 16 stones and 250 nails then use a Sledgehammer to upgrade the flag. 
 
 Please refrain from hoarding vehicles and loot - if you have collected a lot of the same item or extra cars, ditch the extra ones you don't need (or sell them at the traders / player-to-player market if they're valuable). Your sacrifice improves server performance for all of us and prolongs wipe cycles.
+
+There is also a max limit of 8 code locks per Territory to ensure no base is ever invincible to raiding - but if you upgrade all gates/doors to their max tier then getting through all doors via raiding is going to be very, very difficult.
 
 # MMG Storage Crafting Guide
 
