@@ -26,7 +26,7 @@ This is to prevent players logging out with all their explosives to protect them
 
 # Safes
 
-You can find some secure safes in contamination zones and the industrial radiation zone - these safes are locked and cannot be opened without the code. The only way to raid a safe is using a Propane Torch - these propane torches can spawn on helicrashes and convoys but are quite rare.
+You can find some secure safes in contamination zones and the industrial radiation zone - these safes are locked and cannot be opened without the code. The only way to raid a safe is using a Propane Torch - these Propane Torches can spawn in Contaminated Areas, the Underground Bunker, and the Radiation Zone.
 
 ---
 
