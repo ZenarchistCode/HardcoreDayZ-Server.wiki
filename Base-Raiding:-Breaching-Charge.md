@@ -10,13 +10,19 @@ Sulfur and Charcoal can spawn anywhere - so loot the map far and wide to find th
 
 Heavy breaching charges can spawn in the static toxic zones (Radunin or Lukow Airfield), and homemade breaching charges can spawn in the underground bunker.
 
-Only homemade breaching charges are craftable on our server - heavies can only be found in toxic zones.
+The parts to build heavy breaching charges spawn in high tier areas and are distributed to various places - some parts can be found on helicrashes/convoys and some can be found in the underground bunker/contaminated zones/radiation zone.
 
 You cannot raid walls on our server - only doors/objects which allow a codelock to be attached.
 
 Breaching charges WILL destroy other nearby charges - so only place one explosive at a time!
 
 **Note:** raid health resets on server restarts. So make sure to fully destroy a door before the server restarts to avoid wasting charges. Be careful raiding near scheduled server restarts. Planted charges will deactivate over a server restart and can be re-activated, but the door health will be reset.
+
+# Drop On Logout
+
+WARNING: if you logout or disconnect with a breaching charge anywhere in your player's inventory or an item in your hands (eg. a bag), it will drop onto the ground! 
+
+This is to prevent players logging out with all their explosives to protect them from raiders. If a breaching charge is dropped onto the ground by this mechanic then its despawn timer is set to 24 hours - so you can stash it in a bush etc if you're far from base and need to logout. Just don't forget to pick it up the next day!
 
 ---
 
