@@ -16,7 +16,11 @@ You cannot raid walls on our server - only doors/objects which allow a codelock 
 
 Breaching charges WILL destroy other nearby charges - so only place one explosive at a time!
 
-**Note:** raid health resets on server restarts. So make sure to fully destroy a door before the server restarts to avoid wasting charges. Be careful raiding near scheduled server restarts. Planted charges will deactivate over a server restart and can be re-activated, but the door health will be reset.
+# Raid Health
+
+Each raidable object has a hidden "raid health" HP stat. A breaching charge depletes the health until the door/gate is destroyed. Doors which have been partially raided will restore +1 HP of their max raid health per server restart - so if you can't finish the job in one restart, make sure to bring an extra explosive!
+
+A planted charge will deactivate itself if the server restarts and can be re-activated when you log back in.
 
 # Drop On Logout
 
