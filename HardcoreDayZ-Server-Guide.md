@@ -56,6 +56,8 @@ Throw a battery in it and you can press `P` to open the chat GUI.
 
 It also doubles as a wearable GPS device, and if you hold N it will open the GPS HUD - great for navigation while driving.
 
+You can also use a regular Radio or Field Transceiver to chat.
+
 # Quests & Traders
 
 We run Expansion Quests on our server.
