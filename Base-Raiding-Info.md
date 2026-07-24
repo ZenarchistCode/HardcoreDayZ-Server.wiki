@@ -18,9 +18,13 @@ Breaching charges WILL destroy other nearby charges - so only place one explosiv
 
 # Raid Health
 
-Each raidable object has a hidden "raid health" HP stat. A breaching charge depletes the health until the door/gate is destroyed. Doors which have been partially raided will restore +1 HP of their max raid health per server restart - so if you can't finish the job in one restart, make sure to bring an extra explosive!
+Each raidable object has a hidden "raid health" HP stat (unrelated to its visible health). 
+
+A breaching charge depletes the health until the door/gate is destroyed. Doors which have been partially raided will restore +1 HP of their max raid health per server restart - so if you can't finish the job in one restart, make sure to bring an extra explosive!
 
 A planted charge will deactivate itself if the server restarts and can be re-activated when you log back in.
+
+Use a BBP Tape Measure to check the health of a raidable object - this tool will also tell you how long until a given item will despawn if it is left untouched.
 
 # Drop On Logout
 
