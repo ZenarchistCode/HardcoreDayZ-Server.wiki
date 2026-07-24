@@ -15,6 +15,8 @@ The cabin is built in stages:
 - Front Window Shutter
 - Back Window Shutter
 
+Cabins can be built without requiring a Territory Flag, but only 1 cabin can be built within a 100m radius.
+
 ---
 
 ## Quick Material Summary
