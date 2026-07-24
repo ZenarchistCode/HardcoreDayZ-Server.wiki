@@ -18,9 +18,9 @@ Server Modpack: https://steamcommunity.com/sharedfiles/filedetails/?id=349307277
 ---
 **Quicklinks:**
 
-* [Changelog](https://github.com/ZenarchistCode/HardcoreDayZ-Server/wiki/.Changelog.)
+* [Changelog](https://github.com/ZenarchistCode/HardcoreDayZ-Server/wiki/.Changelog)
 
-* [Report bug](https://github.com/ZenarchistCode/HardcoreDayZ-Server/wiki/.Report-Bug.)
+* [Report bug](https://github.com/ZenarchistCode/HardcoreDayZ-Server/wiki/.Report-Bug)
 
 * [Server Wiki](https://github.com/ZenarchistCode/HardcoreDayZ-Server/wiki/HardcoreDayZ-Server-Guide)
 
