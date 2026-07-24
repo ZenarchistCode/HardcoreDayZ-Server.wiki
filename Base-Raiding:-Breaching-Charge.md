@@ -8,7 +8,7 @@ Gunpowder and Explosives can spawn inside dynamic gas artillery strike zones, so
 
 Sulfur and Charcoal can spawn anywhere - so loot the map far and wide to find the materials you need.
 
-Heavy breaching charges can spawn in the static toxic zones (Radunin or Lukow Airfield), and homemade breaching charges can spawn in the underground bunker.
+Heavy breaching charges can spawn in the southern industrial radiation zone (looting this zone requires full NBC gear and/or strong anti-radiation medicine and a decontamination shower to clean any found items of radiation), and homemade breaching charges can spawn in the underground bunker.
 
 The parts to build heavy breaching charges spawn in high tier areas and are distributed to various places - some parts can be found on helicrashes/convoys and some can be found in the underground bunker/contaminated zones/radiation zone.
 
