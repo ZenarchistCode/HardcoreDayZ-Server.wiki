@@ -305,6 +305,10 @@ Each metal wall panel costs:
 
 A flag pole is used to help maintain persistence for nearby base items.
 
+You can increase how many items and basebuilding objects you are permitted to store/build by upgrading your Territory Flag tier. Attach 16 stones and 250 nails and a T2 or T3 upgrade kit, then use a Sledgehammer to upgrade the flag. 
+
+T2 upgrade kits spawn in the Underground Bunker and T3 kits spawn in the southern industrial Radiation Zone.
+
 ## Required Kit
 
 | Item | Quantity |
