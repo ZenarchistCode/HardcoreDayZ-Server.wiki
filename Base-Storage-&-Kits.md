@@ -10,7 +10,9 @@ Note: all storage items typically last 2 weeks in-game without a Territory Flag,
 
 All territories have a limit of how many basebuilding objects and stored item cargo is allowed, and how many code locks can be attached to doors. The limits are automatically enforced. This is to help maintain server stability and raid balance.
 
-You can increase how many items and basebuilding objects you are permitted to store/build by upgrading your Territory Flag tier. Attach 16 stones and 250 nails then use a Sledgehammer to upgrade the flag. 
+You can increase how many items and basebuilding objects you are permitted to store/build by upgrading your Territory Flag tier. Attach 16 stones and 250 nails and a T2 or T3 upgrade kit, then use a Sledgehammer to upgrade the flag. 
+
+T2 upgrade kits spawn in the Underground Bunker and T3 kits spawn in the southern industrial Radiation Zone.
 
 Please refrain from hoarding vehicles and loot - if you have collected a lot of the same item or extra cars, ditch the extra ones you don't need (or sell them at the traders / player-to-player market if they're valuable). Your sacrifice improves server performance for all of us and prolongs wipe cycles.
 
