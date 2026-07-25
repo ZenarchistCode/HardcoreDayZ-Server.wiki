@@ -10,6 +10,8 @@ You can protect yourself from radiation by wearing a full NBC suit and gasmask, 
 
 ## Radiation Detection
 
+Radiation zones are invisible. There is no toxic cloud or any visible sign of radiation.
+
 If you find a Dosimeter, put a battery in it and switch it on to detect radiation zones AND radiation on your clothing/items. Helicrashes have a 50% chance to spawn a radiation zone on them - so use a Dosimeter to detect if a helicrash is contaminated before heading in.
 
 ## Radiation Accumulation & Decontamination
