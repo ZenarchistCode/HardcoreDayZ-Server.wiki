@@ -90,6 +90,21 @@ There are limitations on what is allowed for paying players - there can be no pa
 
 Check out our [Discord](https://discord.hardcoredayz.com/) or [donation page](https://donate.hardcoredayz.com/) for more information.
 
+Once you've donated and supplied the textures and they've been implemented into the game, these are the instructions on how to access your gear:
+
+Instructions:
+As the faction leader you'll need to:
+
+1. Find a vanilla in-game flag (or buy them from Sanctuary)
+2. Find a spraypaint can (or buy them from Sanctuary)
+3. Use the paint on the flag to convert it into your flag
+4. Cut up the flag to get armbands
+5. Use an armband on the gear you want to convert into your faction skin
+6. You can use the faction flag on other players to add/remove them to your faction
+7. Members in your faction can craft their own flags/armbands, but can't invite other members
+
+Depending on the requested gear/textures, I might also need to add your skins to the trader to satisfy Bohemia's rules about certain items being accessible by all players to avoid giving any in-game advantage.
+
 # Weather Seasons
 
 Every week or two we change seasons - from Summer, to [Early Winter](https://steamcommunity.com/sharedfiles/filedetails/?id=3346291656) (with snow), to [Full Winter](https://steamcommunity.com/workshop/filedetails/?id=1984446692), to [Late Winter](https://steamcommunity.com/sharedfiles/filedetails/?id=3346291656) (with rain), to [Autumn](https://steamcommunity.com/sharedfiles/filedetails/?id=3043002153), back to Summer (vanilla).
