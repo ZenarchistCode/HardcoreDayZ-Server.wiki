@@ -92,7 +92,7 @@ Check out our [Discord](https://discord.hardcoredayz.com/) or [donation page](ht
 
 Once you've donated and supplied the textures and they've been implemented into the game, these are the instructions on how to access your gear:
 
-Instructions:
+## Instructions:
 As the faction leader you'll need to:
 
 1. Find a vanilla in-game flag (or buy them from Sanctuary)
