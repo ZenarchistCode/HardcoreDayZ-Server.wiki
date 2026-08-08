@@ -16,6 +16,8 @@ You cannot raid walls on our server - only doors/objects which allow a codelock 
 
 Breaching charges WILL destroy other nearby charges - so only place one explosive at a time!
 
+NOTE: Dismantle Anywhere is enabled inside your own territory, so you can dismantle base objects from any angle. But only territory members can do this - non-territory members need to destroy the territory flag with a breaching charge, and then get on the soft-side of your walls to dismantle them.
+
 # Raid Health
 
 Each raidable object has a hidden "raid health" HP stat (unrelated to its visible health). 
