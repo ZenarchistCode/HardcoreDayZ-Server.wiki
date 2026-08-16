@@ -6,9 +6,9 @@ Video guide: https://www.youtube.com/watch?v=9q6xYKX1Tgg
 
 To grow weed you'll first need to find seeds - they spawn in the world anywhere normal food & seeds spawn, but some strains are rarer than others. You can also get seeds via airdrops, treasure loot and AI missions.
 
-All strains take about 1 hour to grow - make sure to fertilize them first to get the maximum yield.
+All strains take about 1 hour to grow - make sure to fertilize them first to get the maximum yield, and use disinfectant spray to keep the bugs away and avoid diseases forming on your buds and ruining your harvest.
 
-A fully grown plant will despawn if it goes spoiled, so make sure to check back on the plant and harvest it.
+A fully grown plant will despawn if it goes spoiled, so make sure to check back on the plant and harvest it as soon as it's ready.
 
 # Drying Weed
 
