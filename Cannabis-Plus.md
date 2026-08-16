@@ -18,6 +18,8 @@ Once your weed is fully grown, harvest it and attach the harvested plants to the
 
 When your weed has dried you'll get a bunch of buds. You'll need to attach these buds to the Cannabis Workbench with all the required machinery also attached, and then activate the workbench to begin the wrapping process.
 
+Once you have your weed wrapped up into pretty bricks you can take them to the Black Market Trader to get yourself a juicy profit.
+
 # Workbench
 
 You will need a Cannabis Workbench to get started bagging your weed, which is required to sell it.
