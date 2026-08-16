@@ -8,7 +8,7 @@ To grow weed you'll first need to find seeds - they spawn in the world anywhere 
 
 All strains take about 1 hour to grow - make sure to fertilize them first to get the maximum yield and avoid infestation.
 
-A fully grown plant will despawn if it goes spoiled, so make sure to check back on the plant and harvest it. A plant should take about 24 hours to spoil, but the game can be a bit 
+A fully grown plant will despawn if it goes spoiled, so make sure to check back on the plant and harvest it. Fertilizer will speed up the grow process.
 
 # Drying Weed
 
