@@ -56,7 +56,7 @@ Craft a Cabin Kit by using 10 planks on 1 large stone.
 
 | Task | Tool |
 |---|---|
-| Build foundations | Sledgehammer |
+| Build foundations | Shovel |
 | Build floor, walls, door, roof and shutters | Hammer or Hatchet |
 | Build water tap | Shovel
 
@@ -89,7 +89,7 @@ Required tool:
 
 | Tool | Quantity |
 |---|---:|
-| Sledgehammer | 1 |
+| Shovel | 1 |
 
 The Floor cannot be built until the Foundations are complete.
 
