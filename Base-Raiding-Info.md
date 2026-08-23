@@ -237,7 +237,7 @@ This applies to:
 ## Important Notes
 
 - Charges only damage objects within 1 metre of the explosion.
-- Explosives will penetrate walls - so closely double-stacked doors will be destroyed.
+- Explosives will penetrate walls - so make sure to place doors 1+ metre apart.
 - Both normal and heavy charges can raid every listed object.
 - Heavy charges simply count as 2 raid damage instead of 1.
 - Some objects may take multiple charges before a part is destroyed.
