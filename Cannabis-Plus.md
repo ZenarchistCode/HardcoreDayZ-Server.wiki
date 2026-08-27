@@ -44,6 +44,10 @@ You cannot mix different strains, so make sure you are bagging the same strain -
 
 Once you have 16 bags of a single strain, attach it to the Wrapper section and you'll produce a brick. Again - bricks cannot be mixed, so if you have a brick attached to your wrapper section which is not the same strain as your bagged weed, remove it first.
 
+# Notes
+
+Many of these items are buyable at the Black Market Trader - but they're not cheap! Finding them in natural spawns or airdrops is the cheapest way to get them.
+
 Only bricks are sellable at the Black Market - so don't waste your time trying to sell the small bags.
 
 Some strains sell for more money than others. The rarer the strain, the higher the price you'll get for it.
