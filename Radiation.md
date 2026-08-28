@@ -34,6 +34,8 @@ The only cure for radiation poisoning is medicine: you will need to use an Anti-
 
 You can use an anti-radiation shower to reduce your "rad buffer" hidden stat and clean items, but you cannot use an anti-radiation shower to cure the sickness once you fall ill - only medicine will cure you, and it takes time, so be patient. Dying from radiation sickness takes a long time from full health, so don't panic - just seek medical treatment ASAP if you get sick.
 
+If you get severe radiation poisoning it can take several anti-rad injectors to clear the illness.
+
 # Zones
 
 ## Helicopter Crashes
