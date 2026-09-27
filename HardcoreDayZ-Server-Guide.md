@@ -139,6 +139,12 @@ When a car is successfully pick-locked, it will de-bind all existing paired car 
 
 If you lose or sell a car but still have a bound key for it, you can use an Electronic Repair Kit on the key to unbind it from any previous vehicles to reuse it on a new car.
 
+# Random Information
+
+Make sure you read the in-game tooltips: they contain a lot of tips about our custom mods that players might not be aware of.
+
+For example: you can repair cracked vehicle window glass with an electronic repair kit.
+
 # Custom Content & Locations
 
 There are many new and unique locations scattered across Livonia - from castles, to military outposts, to caves you can build in - you'll need to explore to find them in-game.
