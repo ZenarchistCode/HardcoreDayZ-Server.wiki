@@ -145,6 +145,8 @@ Make sure you read the in-game tooltips: they contain a lot of tips about our cu
 
 For example: you can repair cracked vehicle window glass with an electronic repair kit.
 
+You can find a full wiki guide for our custom mods here - although not all mods are listed, and the guides on this list are intended for other server admins not necessarily players so they may be a bit technical in nature: [Zen's Mods Wiki](https://github.com/ZenarchistCode/ZenModPack/wiki/Full-Mod-List-&-Descriptions)
+
 # Custom Content & Locations
 
 There are many new and unique locations scattered across Livonia - from castles, to military outposts, to caves you can build in - you'll need to explore to find them in-game.
