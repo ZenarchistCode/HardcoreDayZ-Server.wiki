@@ -34,7 +34,7 @@ We run all of Terje's popular survival mods. They are difficult to learn at firs
 
 # Bases & Raiding
 
-Check out our guides for [BaseBuildingPlus](https://github.com/ZenarchistCode/HardcoreDayZ-Server/wiki/Base-Building:-BBP), [Building Fortifications](https://github.com/ZenarchistCode/HardcoreDayZ-Server/wiki/Base-Building:-Fortifications), [Vanilla](https://github.com/ZenarchistCode/HardcoreDayZ-Server/wiki/Base-Building:-Vanilla), and [Breaching Charge](https://github.com/ZenarchistCode/HardcoreDayZ-Server/wiki/Base-Raiding:-Breaching-Charge).
+Check out our guides for [BaseBuildingPlus](https://github.com/ZenarchistCode/HardcoreDayZ-Server/wiki/Base-Building:-BBP), [Building Fortifications](https://github.com/ZenarchistCode/HardcoreDayZ-Server/wiki/Base-Building:-Fortifications), [Vanilla](https://github.com/ZenarchistCode/HardcoreDayZ-Server/wiki/Base-Building:-Vanilla), and [Breaching Charge](https://github.com/ZenarchistCode/HardcoreDayZ-Server/wiki/Base-Raiding-Info).
 
 Note: we run modified BBP requirements so make sure to read the guide - it's not the same as other servers.
 
