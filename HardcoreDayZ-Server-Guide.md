@@ -32,6 +32,20 @@ We have a great community of supportive players - so reach out to members in our
 
 We run all of Terje's popular survival mods. They are difficult to learn at first - check his wiki guides for details specific to his mods. We have turned down the difficulty on his mods quite a bit, but it's still a steep learning curve: [Terje Wiki](https://github.com/ZenarchistCode/HardcoreDayZ-Server/wiki/Terje-Wiki-Guides)
 
+# HardcoreDayZ Mods
+
+We run a TON of custom mods - most of them are lightweight, small little mods to add to new items or mechanics to enhance immersion and the hardcore survival experience. There are so many little tweaks that I couldn't list them if I wanted to - even I don't remember a lot of them as the server has been in development for several years.
+
+I've done my best to add detailed in-game tooltip hints on the loading screen to explain many of our custom mods and features - make sure to read them when loading in, or open the pause screen in-game to scroll through them manually.
+
+# Dritiness / Hygiene
+
+One example of a custom mod is our Dirtiness mechanic. Over time, your character gets dirty from performing certain actions (eg. building, digging, skinning animals etc). Some actions make you dirtier faster than others.
+
+When your character reaches 50% dirtiness, they will have mud-covered hands. This means it's time for a bath - head to the nearest water source or pull our your canteen and take a sponge bath. You can clean yourself completely and immediately by simply swimming in deep water.
+
+If you leave your character's hygiene for too long, they will eventually become 100% dirty - you will see a dirty hand badge icon appear near your health stat icons, and you may periodically have flies swarm you - at this stage, your immune system is -50% compromised, so you really need to take a bath ASAP to avoid getting sick.
+
 # Bases & Raiding
 
 Check out our guides for [BaseBuildingPlus](https://github.com/ZenarchistCode/HardcoreDayZ-Server/wiki/Base-Building:-BBP), [Building Fortifications](https://github.com/ZenarchistCode/HardcoreDayZ-Server/wiki/Base-Building:-Fortifications), [Vanilla](https://github.com/ZenarchistCode/HardcoreDayZ-Server/wiki/Base-Building:-Vanilla), and [Breaching Charge](https://github.com/ZenarchistCode/HardcoreDayZ-Server/wiki/Base-Raiding-Info).
