@@ -1,24 +1,6 @@
 <img width="270" height="150" alt="icon" src="https://github.com/user-attachments/assets/43d05dfd-0991-4a5a-8be9-21c8bc1982dc" />
 
-# Server Rules
-
-We don't have many rules here. It is a zombie apocalypse, after all, and anything goes when it comes to survival.
-
-But - there are some important guidelines we enforce to keep the game fun and as fair as possible.
-
-The following offenses may get your Steam account banned from our server, and depending on the offense, your ban may be shared across many Oceanic community servers and any alt Steam accounts.
-
-**DO NOT DO ANY OF THESE AND YOU'LL FIT IN HERE JUST FINE:**
-
-- Cheating, loot cycling, duping and glitching of any kind. Glitching includes bug abuse and exploiting game mechanics to unfairly raid people or gain an unfair advantage. Examples are: using items to force you to phase through walls, logging out/back in to try to teleport inside bases etc - if you didn't climb in through an obvious window, over a wall, or use an explosive, it's glitching. We run custom cheat detection mods which are server-side and hidden from clients, so don't even try it - you'll get caught.
-- Toxicity - excessive swearing, sexism, racism, or any other kind of unacceptable tism's. This includes griefing/bullying/stream sniping etc. Respect your fellow gamer. We're all here to have fun.
-- Abusing alt accounts to engage in combat or raiding after dying on one of your other characters, or using multiple accounts simultaneously.
-- All bases must be realistic - meaning no crazy monstrosities without foundations, and all base rooms must have at least one raidable entrance.
-- We do not compensate lost gear for anything uncaused by hackers or exploits - this is a game full of bugs, we all die in some way or another at some point - we all have to deal with loss.
-
-DayZ is an unpredictable game. We all die, for all kinds of reasons, many, many times, so no compensation is given for any reason unless there is evidence it was due to unfair play (hacks, exploits, etc). If you require an admin to get you out of trouble every time you get a car stuck, lose a backpack or get raided then this server might not be for you. This server is intended for adventurous players who aren't afraid to start fresh - repeatedly.
-
-# Prepare
+# Step 1: Prepare
 
 You are going to struggle here.
 
