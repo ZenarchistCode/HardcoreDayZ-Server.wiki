@@ -11,10 +11,15 @@ Click the pages on the right sidebar to read about our server & community.
 **Connection Info:**
 
 ```
-Server IP: 103.193.80.6
+Main Server IP (Livonia): 103.193.80.6
 Game Port: 2402
 Server Modpack: https://steamcommunity.com/sharedfiles/filedetails/?id=3493072771
 ```
+
+```
+Secondary Server (Nasdara):
+Game Port: 2302
+Server Modpack: https://steamcommunity.com/sharedfiles/filedetails/?id=2916292985
 ---
 **Quicklinks:**
 
