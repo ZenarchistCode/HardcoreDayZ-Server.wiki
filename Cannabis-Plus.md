@@ -12,7 +12,9 @@ A fully grown plant will despawn if it goes spoiled, and while it should take se
 
 # Drying Weed
 
-To dry weed you'll need to craft a drying pole. Use a wooden log on a rope to make one.
+To dry weed you'll need to craft a drying pole. Use three wooden sticks on a rope to build the kit.
+
+Once you place the kit, you will need to attach a Wooden Log, a Rope, and 20 nails then use a Sledgehammer to build the drying pole.
 
 Once your weed is fully grown, harvest it and attach the harvested plants to the drying pole. The drying process takes 4 hours. You can check the tooltip of the drying post to see exactly how long is left for the drying process.
 
