@@ -12,7 +12,7 @@ A fully grown plant will despawn if it goes spoiled, and while it should take se
 
 # Drying Weed
 
-To dry weed you'll need to craft a drying pole. Use three wooden sticks on a rope to build the kit.
+To dry weed you'll need to build a drying pole. Use three wooden sticks on a rope to build the drying pole's deploy kit (works much the same as a Territory Flag kit).
 
 Once you place the kit, you will need to attach a Wooden Log, a Rope, and 20 nails then use a Sledgehammer to build the drying pole.
 
