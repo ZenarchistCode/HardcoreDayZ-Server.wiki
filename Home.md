@@ -20,7 +20,8 @@ Server Modpack: https://steamcommunity.com/sharedfiles/filedetails/?id=349307277
 Secondary Server (Nasdara):
 Game Port: 2302
 Server Modpack: https://steamcommunity.com/sharedfiles/filedetails/?id=2916292985
----
+```
+
 **Quicklinks:**
 
 * [Changelog](https://github.com/ZenarchistCode/HardcoreDayZ-Server/wiki/.Changelog)
