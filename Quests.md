@@ -18,9 +18,11 @@ The quest board at Sanctuary is where you will find most of our weekly repeatabl
 
 # Bugs
 
-There are bugs with some quests, such as the quest being desynced, or certain quest requirements not spawning in as expected (especially AI-related quests).
+There are bugs that can sometimes occur with some quests, such as the quest becoming desynced, or certain quest related objects or AI not spawning in as expected (especially with AI-escort-related quests). Sometimes logging out and back in can fix this, or waiting for a server restart.
 
-There is not much that can be done about this - the Expansion team are constantly improving the quest code, and I do my best to fix bugs where I can. But if you find a quest is bugged, you can always try resetting it. 
+There is not much that can be done about some bugs as the code for quests is quite complex and there will also be potential issues with complex systems in a game like DayZ - but the Expansion team are constantly improving the quest code, and I do my best to fix bugs where I can. 
+
+If you find the one of your quests is bugged, you can always try resetting it, or open a support ticket for help.
 
 Press the `O` key to open the quest menu - from here you can Reset a quest to restart it (you'll need to re-accept the quest from the quest-giver if you do this).
 
