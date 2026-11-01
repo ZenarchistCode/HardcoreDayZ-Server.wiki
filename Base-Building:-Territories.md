@@ -8,7 +8,7 @@ To create a territory, first build a vanilla [Territory Flag Pole](https://githu
 
 Once you've fully built a flag pole, attach a Flag to it, then hold F on the flag to create a territory. You must name the territory - call it anything you want, no one outside your group can see your territory name.
 
-All players have a **maximum of 2 territories** that they have created, but you can be invited as a member of as many other territories as you like.
+All players have a **maximum of 2 created territories** per player, but you can be invited as a member of as many other territories as you like.
 
 Other players cannot build a territory within 300m of another territory, and the refresher radius (the zone which prevents long-life items from despawning while the flag is up) is 150m.
 
