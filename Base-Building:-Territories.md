@@ -1,6 +1,6 @@
 <img width="270" height="150" alt="icon" src="https://github.com/user-attachments/assets/43d05dfd-0991-4a5a-8be9-21c8bc1982dc" />
 
-# Expansion Territories
+# Expansion Territory
 
 We run Expansion Territories. You will need to create a Territory before you can place most basebuilding kits.
 
