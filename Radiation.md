@@ -1,3 +1,5 @@
+<img width="270" height="150" alt="icon" src="https://github.com/user-attachments/assets/43d05dfd-0991-4a5a-8be9-21c8bc1982dc" />
+
 We run Terje's Radiation mod on this server for some added survival mechanics.
 
 I'll list the important need-to-know info below, but click here to read the full official Terje Radiation wiki guide: https://github.com/TerjeBruoygard/TerjeMods/tree/master/WIKI/en/Radiation
