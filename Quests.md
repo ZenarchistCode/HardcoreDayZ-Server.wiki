@@ -8,6 +8,10 @@ Quests are totally optional, but they're a great way to build up your wealth in 
 
 To start your first quest, head to Sanctuary near Gliniska and speak to Sebastian. All players must complete the Welcome to Sanctuary quest to unlock the Quest Board.
 
+Some quest items must stay in your inventory at all times to be able to complete the quest and will be automatically deleted on server restarts if they are not in your inventory, so always check the tooltip of quest items to see if they must stay on your character. Some quests also reset if you die and respawn.
+
+We also run several "achievement" quests - check the loading screen hints for a full list of achievements, and check the in-game map for travel achievements.
+
 # Quest Board
 
 The quest board at Sanctuary is where you will find most of our weekly repeatable quests - but there are also NPCs scattered throughout the map who offer quests if you stumble upon them.
@@ -21,7 +25,3 @@ There is not much that can be done about this - the Expansion team are constantl
 Press the `O` key to open the quest menu - from here you can Reset a quest to restart it (you'll need to re-accept the quest from the quest-giver if you do this).
 
 You can also press the `?/` key to bring up the on-screen quest HUD.
-
-Some quest items must stay in your inventory at all times to be able to complete the quest and will be automatically deleted on server restarts if they are not in your inventory, so always check the tooltip of quest items to see if they must stay on your character. Some quests also reset if you die and respawn.
-
-We also run several "achievement" quests - check the loading screen hints for a full list of achievements, and check the in-game map for travel achievements.
