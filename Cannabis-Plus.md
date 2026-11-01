@@ -1,3 +1,5 @@
+<img width="270" height="150" alt="icon" src="https://github.com/user-attachments/assets/43d05dfd-0991-4a5a-8be9-21c8bc1982dc" />
+
 If you want to make some extra money, take the time to grow and cultivate your cannabis seeds - they're worth a pretty pennny at the Black Market Trader.
 
 Video guide: https://www.youtube.com/watch?v=9q6xYKX1Tgg
