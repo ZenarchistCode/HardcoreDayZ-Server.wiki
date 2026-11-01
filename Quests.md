@@ -22,7 +22,7 @@ There are bugs that can sometimes occur with some quests, such as the quest beco
 
 There is not much that can be done about some bugs as the code for quests is quite complex and there will also be potential issues with complex systems in a game like DayZ - but the Expansion team are constantly improving the quest code, and I do my best to fix bugs where I can. 
 
-If you find the one of your quests is bugged, you can always try resetting it, or open a support ticket for help.
+If you find the one of your quests is bugged, you can always try resetting it, or open a support ticket on [Discord](https://discord.hardcoredayz.com/) for help.
 
 Press the `O` key to open the quest menu - from here you can Reset a quest to restart it (you'll need to re-accept the quest from the quest-giver if you do this).
 
