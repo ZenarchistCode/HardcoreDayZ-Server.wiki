@@ -12,6 +12,10 @@ All players have a **maximum of 2 created territories** per player, but you can 
 
 Other players cannot build a territory within 300m of another territory, and the refresher radius (the zone which prevents long-life items from despawning while the flag is up) is 150m.
 
+When you fully raise a flag, it takes about 14 days to reach its lowest point. When that happens, your flag despawns. Then any items around it will despawn shortly after - so make sure to keep your flag raised if you're an active player who wants to keep their base!
+
+The faster flag fall rate is to prevent the server from getting clogged up by abandoned bases - vanilla takes 40 days which is way too long given our server typically runs a ~3 month wipe cycle.
+
 # Inviting Members
 
 To invite other members into your territory, press B to open the book and go to Territory Manager. You can only invite players who are standing near you within 10 meters.
