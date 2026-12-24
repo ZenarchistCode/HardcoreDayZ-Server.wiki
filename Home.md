@@ -17,7 +17,7 @@ Server Modpack: https://steamcommunity.com/sharedfiles/filedetails/?id=349307277
 ```
 
 ```
-Secondary Server IP (Nasdara): 103.193.80.6
+Secondary Server IP (Namalsk): 103.193.80.6
 Game Port: 2302
 Server Modpack: https://steamcommunity.com/sharedfiles/filedetails/?id=2916292985
 ```
